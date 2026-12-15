@@ -1,0 +1,208 @@
+{
+  "phone": {
+    "location": {
+      "autoDetect": true,
+      "city": "مكة المكرمة",
+      "country": "المملكة العربية السعودية",
+      "lat": 21.4225,
+      "lng": 39.8262,
+      "calculationMethod": "UmmAlQura"
+    },
+    "prayerAdjustments": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 0,
+      "asr": 0,
+      "maghrib": 0,
+      "isha": 0
+    },
+    "officialSync": {
+      "enabled": true,
+      "autoApplyDiscrepancy": true,
+      "lastSyncTime": null,
+      "lastDiscrepancyReport": null
+    },
+    "notifications": {
+      "prePrayerMinutes": 15,
+      "fridayPrePrayerMinutes": 60,
+      "dailyVideoAfterIshaMinutes": 45,
+      "playAdhanAudio": true
+    },
+    "quranWird": {
+      "riwaya": "hafs",
+      "notificationMode": "both",
+      "reading": {
+        "mode": "sequential",
+        "unit": "juz",
+        "amount": 1,
+        "currentPosition": {
+          "juzNumber": 1,
+          "surahNumber": 1,
+          "hizbNumber": 1,
+          "rubNumber": 1,
+          "pageNumber": 1
+        },
+        "randomDailyWird": null,
+        "afterIshaMinutes": 30,
+        "customTimeEnabled": false,
+        "customTime": "20:30"
+      },
+      "hifz": {
+        "unit": "juz",
+        "amount": 1,
+        "rangeStart": 29,
+        "rangeEnd": 30,
+        "currentPosition": {
+          "juzNumber": 29,
+          "surahNumber": 78,
+          "hizbNumber": 58,
+          "rubNumber": 231,
+          "pageNumber": 582
+        },
+        "afterFajrMinutes": 30,
+        "customTimeEnabled": false,
+        "customTime": "05:45"
+      }
+    },
+    "youtube": {
+      "channels": [],
+      "preferredContextIds": [
+        "ctx_01",
+        "ctx_02",
+        "ctx_03",
+        "ctx_04",
+        "ctx_05",
+        "ctx_10"
+      ]
+    },
+    "performance": {
+      "level": "auto"
+    },
+    "network": {
+      "enabled": true,
+      "showChart": true,
+      "categories": {
+        "youtube": true,
+        "hadith": true,
+        "prayer": true,
+        "location": true,
+        "other": true
+      }
+    }
+  },
+  "desktop": {
+    "location": {
+      "autoDetect": true,
+      "city": "مكة المكرمة",
+      "country": "المملكة العربية السعودية",
+      "lat": 21.4225,
+      "lng": 39.8262,
+      "calculationMethod": "UmmAlQura"
+    },
+    "prayerAdjustments": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 0,
+      "asr": 0,
+      "maghrib": 0,
+      "isha": 0
+    },
+    "officialSync": {
+      "enabled": true,
+      "autoApplyDiscrepancy": true,
+      "lastSyncTime": null,
+      "lastDiscrepancyReport": null
+    },
+    "notifications": {
+      "prePrayerMinutes": 15,
+      "fridayPrePrayerMinutes": 60,
+      "dailyVideoAfterIshaMinutes": 45,
+      "playAdhanAudio": true
+    },
+    "quranWird": {
+      "riwaya": "hafs",
+      "notificationMode": "both",
+      "reading": {
+        "mode": "sequential",
+        "unit": "juz",
+        "amount": 1,
+        "currentPosition": {
+          "juzNumber": 1,
+          "surahNumber": 1,
+          "hizbNumber": 1,
+          "rubNumber": 1,
+          "pageNumber": 1
+        },
+        "randomDailyWird": null,
+        "afterIshaMinutes": 30,
+        "customTimeEnabled": false,
+        "customTime": "20:30"
+      },
+      "hifz": {
+        "unit": "juz",
+        "amount": 1,
+        "rangeStart": 29,
+        "rangeEnd": 30,
+        "currentPosition": {
+          "juzNumber": 29,
+          "surahNumber": 78,
+          "hizbNumber": 58,
+          "rubNumber": 231,
+          "pageNumber": 582
+        },
+        "afterFajrMinutes": 30,
+        "customTimeEnabled": false,
+        "customTime": "05:45"
+      }
+    },
+    "screenLock": {
+      "enabled": false,
+      "minutesBeforeAdhan": 15,
+      "warningMinutes": 1,
+      "snoozeMinutes": 3,
+      "muteSystemAudio": true
+    },
+    "youtube": {
+      "channels": [
+        {
+          "id": "ch_othman",
+          "channelId": "UCWjCSGhmSGu0VLf2mPFS0Kg",
+          "name": "الشيخ د. عثمان الخميس",
+          "category": "الفقه والعقيدة والسيرة"
+        },
+        {
+          "id": "ch_abad",
+          "channelId": "UC6UwNU4kNwbozS9JzDWZtpw",
+          "name": "الشيخ عبد المحسن العباد (مشروع كبار العلماء)",
+          "category": "الحديث وعلوم الشريعة"
+        },
+        {
+          "id": "ch_alsayed",
+          "channelId": "UC12IpvuOpdTF6rr_EcjZc3A",
+          "name": "أحمد السيد - البناء المنهجي وتزكية النفس",
+          "category": "تزكية النفس والمنهجية"
+        },
+        {
+          "id": "ch_othaimeen",
+          "channelId": "UCmEiq5WmEUMKaHMfssimJ_w",
+          "name": "الشيخ محمد بن صالح العثيمين",
+          "category": "الفقه والتفسير"
+        },
+        {
+          "id": "ch_zad",
+          "channelId": "UCOll3M-P7oKs5cSrQ9ytt6g",
+          "name": "قناة زاد العلمية",
+          "category": "تدبر القرآن والعلم الشرعي"
+        }
+      ],
+      "preferredContextIds": [
+        "ctx_01",
+        "ctx_02",
+        "ctx_03",
+        "ctx_04",
+        "ctx_05",
+        "ctx_10"
+      ]
+    }
+  }
+}

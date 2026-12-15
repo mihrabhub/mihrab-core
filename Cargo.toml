@@ -1,0 +1,19 @@
+[package]
+name = "mihrab-core"
+version = "0.1.0"
+edition = "2021"
+description = "Shared, memory-safe Rust core for Mihrab (Desktop Tauri & Mobile Android/WASM): solar prayer times, Qibla, recitation DSL parser, Arabic search, audio cache LRU, and local sync contract."
+license = "LicenseRef-Mihrab-NonCommercial-Waqf"
+
+[lib]
+name = "mihrab_core"
+crate-type = ["rlib", "staticlib", "cdylib"]
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] } # JS key order (settings files, sync comparisons)
+chrono = "0.4"
+chrono-tz = "0.10"
+regex = "1"
+sha2 = "0.10"
+url = "2"
+

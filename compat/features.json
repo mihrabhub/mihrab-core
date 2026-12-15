@@ -1,0 +1,38 @@
+{
+  "about": "Features shared between the Mihrab apps and the mihrab command line. Each app writes the ids and versions it supports to capabilities.json; a breaking change to a feature raises its version.",
+  "features": {
+    "cache.shared": {
+      "version": 1,
+      "short": "shared recitation files",
+      "about": "recitations-v2 folder and the sidecar header format (content-length, x-mihrab-expires, x-mihrab-used, x-mihrab-sha256, x-mihrab-oversized)"
+    },
+    "cache.owner": {
+      "version": 1,
+      "short": "each tool cleans its own files",
+      "about": "x-mihrab-owner header; each tool applies its ceilings to its own files and may promote the other's temporary files to kept ones"
+    },
+    "download.decision": {
+      "version": 1,
+      "short": "one download choice for both",
+      "about": "recitation-download.json: mode temporary | ask, shared by the CLI and the app"
+    },
+    "playback.single": {
+      "version": 1,
+      "short": "only one player at a time",
+      "about": "now-playing.json: the last player to start keeps the audio, the others stop"
+    },
+    "editor.script": {
+      "version": 1,
+      "short": "wird :load and :save with the app",
+      "about": "the Nabra editor text in a shared file, so mihrab wird :load and :save reach the app"
+    }
+  },
+  "legacy": {
+    "legacy-electron": {
+      "about": "Electron up to 1.0.4: writes no capabilities.json",
+      "features": {
+        "cache.shared": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+Mihrab Non-Commercial Islamic Waqf License
+
+Copyright (c) 2026 MihrabHub (https://mihrabhub.com)
+
+This project is dedicated as a Waqf (ongoing charity) for the sake of Allah Almighty for Muslims worldwide.
+
+1. Permitted Uses (Strictly Non-Commercial)
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software, source code, and associated documentation files (the "Software"), to use, study, modify, copy, and redistribute the Software, strictly subject to ALL of the following conditions:
+  (a) Ethical & Islamic Purpose: The Software and any derivative work must be used strictly in ways that please Allah Almighty and do not violate Islamic principles.
+  (b) Strictly Non-Commercial: The Software may only be used, distributed, or adapted for non-commercial purposes.
+  (c) License Inclusion: A copy of this official LICENSE file from the repository MUST be included in all copies, redistributions, or substantial portions of the Software.
+  (d) Attribution: Clear attribution to MihrabHub (https://mihrabhub.com) MUST be preserved and displayed in any non-commercial project, redistribution, or derivative work that uses or builds upon this Software.
+
+2. Strictly Prohibited Uses (No Commercial Use)
+Commercial use of this Software is STRICTLY PROHIBITED without exception. You may NOT:
+  (a) Use, incorporate, bundle, or consume any of the Software's code, assets, data, translations, audio metadata, or files in any commercial product, paid application, subscription service, ad-supported product, or for-profit project.
+  (b) Sell, sublicense, rent, lease, or otherwise monetize the Software or any derivative work based on it.
+
+  Note: If you need the Mihrab prayer-time calculation engine for a commercial or paid product, use the official standalone library `mihrab-prayer` (https://github.com/mihrabhub/mihrab-prayer) under the Mihrab Calibration Engine License 1.0.
+
+3. Voluntary Support
+Voluntary, non-commercial donations to support ongoing maintenance are permitted provided they are spent in ways that please Allah Almighty and never gate features, content, or access behind payment.
+
+4. Third-Party Components
+Third-party libraries, Quranic text/audio sources, Hadith sources, and data files remain subject to their own respective licenses and attributions.
+
+5. Disclaimer
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.

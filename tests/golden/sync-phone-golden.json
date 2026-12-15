@@ -1,0 +1,2873 @@
+{
+ "scenarios": [
+  {
+   "name": "fresh",
+   "input": {
+    "saved": null,
+    "state": null,
+    "steps": [
+     {
+      "op": "status"
+     }
+    ]
+   },
+   "transcript": [],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [],
+   "finalState": "{\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"links\":[]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [],
+    "candidateName": null
+   },
+   "savedHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  },
+  {
+   "name": "badOffers",
+   "input": {
+    "saved": null,
+    "state": null,
+    "steps": [
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":80,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     },
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"short\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     },
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"xyz\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     },
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"short\"}",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     },
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "sideways",
+       [
+        "channels"
+       ]
+      ]
+     },
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "desktop-to-phone",
+       [
+        "location"
+       ]
+      ]
+     },
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "two-way",
+       [
+        "channels",
+        "channels"
+       ]
+      ]
+     },
+     {
+      "op": "finish"
+     },
+     {
+      "op": "setAutoSync",
+      "args": [
+       "yes"
+      ]
+     },
+     {
+      "op": "configure",
+      "args": [
+       "Dk_desktop_identifier_0001",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     },
+     {
+      "op": "unlink",
+      "args": [
+       "Dk_desktop_identifier_0001"
+      ]
+     }
+    ]
+   },
+   "transcript": [],
+   "results": [
+    {
+     "error": {
+      "message": "هذا الرمز ليس دعوة ربط من محراب.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "error": {
+      "message": "هذا الرمز ليس دعوة ربط من محراب.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "error": {
+      "message": "هذا الرمز ليس دعوة ربط من محراب.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "error": {
+      "message": "هذا الرمز ليس دعوة ربط من محراب.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "error": {
+      "message": "بيانات المزامنة غير صالحة.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "error": {
+      "message": "بيانات المزامنة غير صالحة.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "error": {
+      "message": "بيانات المزامنة غير صالحة.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "error": {
+      "message": "انتهت مهلة الاقتران.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "error": {
+      "message": "قيمة المزامنة التلقائية غير صالحة.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "error": {
+      "message": "الحاسوب غير مرتبط.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [],
+   "finalState": "{\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"links\":[]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [],
+    "candidateName": null
+   },
+   "savedHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  },
+  {
+   "name": "pairAndSync",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     }
+    },
+    "state": null,
+    "steps": [
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "two-way",
+       [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      ]
+     },
+     {
+      "op": "finish"
+     },
+     {
+      "op": "finish",
+      "advance": 2000
+     },
+     {
+      "op": "tick",
+      "advance": 60000
+     },
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": null,
+     "route": "/pair",
+     "body": "{\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\",\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"code\":\"4821\",\"desktopName\":\"My\\tDesktop\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": null,
+     "route": "/pair-status",
+     "body": "{\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\",\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"waiting\":true}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": null,
+     "route": "/pair-status",
+     "body": "{\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\",\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"link\":{\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"desktopName\":\"My Desktop\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/exchange",
+     "body": "{\"protocolVersion\":5,\"sequence\":1,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"ack\":1,\"changes\":{\"channels\":[{\"channelId\":\"UCbbbbbbbbbbbbbbbbbbbbbb\",\"name\":\"B\"}],\"settings\":{\"language\":\"fr\",\"theme\":\"royal-sapphire\",\"mode\":\"light\"}},\"conflicts\":[],\"details\":[{\"group\":\"channels\",\"note\":\"merged\"}]}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/exchange",
+     "body": "{\"protocolVersion\":5,\"sequence\":2,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCbbbbbbbbbbbbbbbbbbbbbb\",\"name\":\"B\"}],\"settings\":{\"language\":\"fr\",\"theme\":\"royal-sapphire\",\"mode\":\"light\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{},\"settings\":{}},\"applied\":{\"channels\":1,\"settings\":1},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"ack\":2,\"changes\":{\"channels\":[{\"channelId\":\"UCbbbbbbbbbbbbbbbbbbbbbb\",\"name\":\"B\"}],\"settings\":{\"language\":\"fr\",\"theme\":\"royal-sapphire\",\"mode\":\"light\"}},\"conflicts\":[],\"details\":[{\"group\":\"channels\",\"note\":\"merged\"}]}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidate": "4821",
+      "candidateName": "My Desktop"
+     }
+    },
+    {
+     "output": {
+      "waiting": true
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "My Desktop",
+        "link": {
+         "phoneId": "008d5fd8cbd660d4816673ca28b15e307188f97f2461b496",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "008d5fd8cbd660d4816673ca28b15e307188f97f2461b496",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": 1796040062000,
+        "conflicts": [],
+        "details": [
+         {
+          "group": "channels",
+          "note": "merged"
+         }
+        ],
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "error": {
+      "message": "هذا الحاسوب مرتبط بالفعل.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "008d5fd8cbd660d4816673ca28b15e307188f97f2461b496",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": 1796040002000,
+        "conflicts": [],
+        "details": [
+         {
+          "group": "channels",
+          "note": "merged"
+         }
+        ],
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "008d5fd8cbd660d4816673ca28b15e307188f97f2461b496",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": 1796040062000,
+        "conflicts": [],
+        "details": [
+         {
+          "group": "channels",
+          "note": "merged"
+         }
+        ],
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":2,\"applied\":{\"channels\":2,\"settings\":2},\"last\":1796040062000,\"conflicts\":[],\"details\":[{\"group\":\"channels\",\"note\":\"merged\"}]}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "008d5fd8cbd660d4816673ca28b15e307188f97f2461b496",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "last": 1796040062000,
+      "conflicts": [],
+      "details": [
+       {
+        "group": "channels",
+        "note": "merged"
+       }
+      ],
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "491375db709a4212476aceaf643396ca5902f72ca3294e7ddd2c11048723595c"
+  },
+  {
+   "name": "pairChangedLink",
+   "input": {
+    "saved": null,
+    "state": null,
+    "steps": [
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     },
+     {
+      "op": "finish"
+     },
+     {
+      "op": "finish",
+      "advance": 2000
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": null,
+     "route": "/pair",
+     "body": "{\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\",\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"direction\":\"two-way\",\"groups\":[\"channels\"],\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"code\":\"4821\",\"desktopName\":\"My\\tDesktop\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": null,
+     "route": "/pair-status",
+     "body": "{\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\",\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"waiting\":true}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": null,
+     "route": "/pair-status",
+     "body": "{\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\",\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"link\":{\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"phone-to-desktop\",\"groups\":[\"channels\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"desktopName\":\"My Desktop\"}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidate": "4821",
+      "candidateName": "My Desktop"
+     }
+    },
+    {
+     "output": {
+      "waiting": true
+     }
+    },
+    {
+     "error": {
+      "message": "تغيّرت صلاحيات الدعوة.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    }
+   ],
+   "events": [],
+   "finalState": "{\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"links\":[]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [],
+    "candidate": "4821",
+    "candidateName": "My Desktop"
+   },
+   "savedHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  },
+  {
+   "name": "busyCandidate",
+   "input": {
+    "saved": null,
+    "state": null,
+    "steps": [
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     },
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     },
+     {
+      "op": "cancel"
+     },
+     {
+      "op": "pair",
+      "args": [
+       "{\"version\":1,\"port\":17777,\"host\":\"192.168.11.108\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"desktopName\":\"PC\\nHome\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\"}",
+       "two-way",
+       [
+        "channels"
+       ]
+      ],
+      "advance": 1000
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": null,
+     "route": "/pair",
+     "body": "{\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\",\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"direction\":\"two-way\",\"groups\":[\"channels\"],\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"code\":\"4821\",\"desktopName\":\"My\\tDesktop\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": null,
+     "route": "/pair",
+     "body": "{\"invitation\":\"IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII\",\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"direction\":\"two-way\",\"groups\":[\"channels\"],\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"code\":\"4821\",\"desktopName\":\"My\\tDesktop\"}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidate": "4821",
+      "candidateName": "My Desktop"
+     }
+    },
+    {
+     "error": {
+      "message": "أكمل طلب الربط الحالي أو ألغِه.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidateName": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidate": "4821",
+      "candidateName": "My Desktop"
+     }
+    }
+   ],
+   "events": [],
+   "finalState": "{\"phoneId\":\"008d5fd8cbd660d4816673ca28b15e307188f97f2461b496\",\"links\":[]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [],
+    "candidate": "4821",
+    "candidateName": "My Desktop"
+   },
+   "savedHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  },
+  {
+   "name": "conflict",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "tick"
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/exchange",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"ack\":5,\"changes\":{\"channels\":[{\"channelId\":\"UCzzzzzzzzzzzzzzzzzzzzzz\",\"name\":\"Z\"}]},\"conflicts\":[\"wird\",\"wird\"],\"details\":[]}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": 1796040000000,
+        "conflicts": [
+         "wird"
+        ],
+        "details": [],
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": 1796040000000,
+        "conflicts": [
+         "wird"
+        ],
+        "details": [],
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"applied\":{\"channels\":5},\"last\":1796040000000,\"conflicts\":[\"wird\"],\"details\":[]}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "last": 1796040000000,
+      "conflicts": [
+       "wird"
+      ],
+      "details": [],
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "42da620e67031b3357ecdbb6ec15eb07f0bfce76554f37f17d606c3a8a80c830"
+  },
+  {
+   "name": "unauthorized",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "tick"
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/exchange",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"ack\":5,\"changes\":{\"reminders\":[]},\"conflicts\":[],\"details\":[]}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": null,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": null,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"outbox\":{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{}},\"last\":null}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "last": null,
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "wrongAck",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "tick"
+     },
+     {
+      "op": "tick",
+      "advance": 1000
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/exchange",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"ack\":99,\"changes\":{},\"conflicts\":[],\"details\":[]}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/exchange",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"ack\":99,\"changes\":{},\"conflicts\":[],\"details\":[]}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": null,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": null,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": null,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": null,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"outbox\":{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{}},\"last\":null}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "last": null,
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "revoked",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "tick"
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/exchange",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "status": 403,
+     "reply": "{\"error\":\"unpaired\"}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "protocolMismatch": true
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-compatibility-changed",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "protocolMismatch": true
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "protocolMismatch": true
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"outbox\":{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{}}}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "protocolMismatch": true
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "protocol",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "tick"
+     },
+     {
+      "op": "status"
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":3}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "protocolMismatch": true
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "protocolMismatch": true
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-compatibility-changed",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "protocolMismatch": true
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "protocolMismatch": true
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "protocolMismatch": true
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "networkDown",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "tick"
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 0,
+     "reply": ""
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": null,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": null,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4,\"last\":null}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "last": null,
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "autoSyncOff",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "device",
+      "lat": 35.76,
+      "lng": -5.83
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}],\"autoSync\":true}",
+    "steps": [
+     {
+      "op": "setAutoSync",
+      "args": [
+       false
+      ]
+     },
+     {
+      "op": "tick",
+      "args": [
+       {
+        "automatic": true
+       }
+      ]
+     },
+     {
+      "op": "tick",
+      "args": [
+       {
+        "statusOnly": true
+       }
+      ]
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Renamed PC\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/exchange",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"location\",\"groups\":{\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"ack\":5,\"changes\":{},\"conflicts\":[],\"details\":[]}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Renamed PC\"}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": false,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": false,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Renamed PC",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": 1796040000000,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": false,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Renamed PC",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": 1796040000000,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": false,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Renamed PC",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": 1796040000000,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Renamed PC\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"last\":1796040000000}],\"autoSync\":false}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": false,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Renamed PC",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "last": 1796040000000,
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "50400ca771bf216c1322bb3f0c69b4fb4ba8b02df6830e610ac996a5b8a74ad3"
+  },
+  {
+   "name": "resolution",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "tick",
+      "args": [
+       {
+        "desktopId": "Dk_desktop_identifier_0001",
+        "resolution": {
+         "channels": {
+          "UCaaaaaaaaaaaaaaaaaaaaaa": "phone"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/exchange",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"resolution\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":\"phone\"}},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"ack\":5,\"changes\":{},\"conflicts\":[],\"details\":[]}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": 1796040000000,
+        "conflicts": [],
+        "details": [],
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": 1796040000000,
+        "conflicts": [],
+        "details": [],
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"last\":1796040000000,\"conflicts\":[],\"details\":[]}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "last": 1796040000000,
+      "conflicts": [],
+      "details": [],
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "configure",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4,\"outbox\":{\"protocolVersion\":5,\"sequence\":4,\"scope\":\"all\",\"groups\":{},\"clocks\":{},\"applied\":{}},\"conflicts\":[\"wird\"]}]}",
+    "steps": [
+     {
+      "op": "configure",
+      "args": [
+       "Dk_desktop_identifier_0001",
+       "phone-to-desktop",
+       [
+        "channels",
+        "location"
+       ]
+      ]
+     },
+     {
+      "op": "configure",
+      "args": [
+       "Dk_unknown_desktop_00001",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/configure",
+     "body": "{\"previous\":{\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"]},\"direction\":\"phone-to-desktop\",\"groups\":[\"channels\",\"location\"],\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"direction\":\"phone-to-desktop\",\"groups\":[\"channels\",\"location\"]}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/exchange",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"ack\":5,\"changes\":{},\"conflicts\":[],\"details\":[]}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "phone-to-desktop",
+         "groups": [
+          "channels",
+          "location"
+         ]
+        },
+        "last": 1796040000000,
+        "conflicts": [],
+        "details": [],
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "error": {
+      "message": "الحاسوب غير مرتبط.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "phone-to-desktop",
+         "groups": [
+          "channels",
+          "location"
+         ]
+        },
+        "last": 1796040000000,
+        "conflicts": [],
+        "details": [],
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"phone-to-desktop\",\"groups\":[\"channels\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"last\":1796040000000,\"conflicts\":[],\"details\":[]}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "phone-to-desktop",
+       "groups": [
+        "channels",
+        "location"
+       ]
+      },
+      "last": 1796040000000,
+      "conflicts": [],
+      "details": [],
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "configureBadReply",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "configure",
+      "args": [
+       "Dk_desktop_identifier_0001",
+       "two-way",
+       [
+        "channels"
+       ]
+      ]
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/configure",
+     "body": "{\"previous\":{\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"]},\"direction\":\"two-way\",\"groups\":[\"channels\"],\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"groups\":[\"channels\"],\"direction\":\"two-way\"}"
+    }
+   ],
+   "results": [
+    {
+     "error": {
+      "message": "رد إعدادات غير صالح.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    }
+   ],
+   "events": [],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "dropLocation",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "dropLocation",
+      "args": [
+       "Dk_desktop_identifier_0001"
+      ]
+     },
+     {
+      "op": "dropLocation",
+      "args": [
+       "Dk_desktop_identifier_0001"
+      ]
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/drop-location",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"groups\":[\"channels\",\"settings\",\"wird\"]}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird"
+         ]
+        },
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    },
+    {
+     "error": {
+      "message": "افصل الربط لإيقاف مشاركة الموقع.",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    }
+   ],
+   "events": [],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird"
+       ]
+      },
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "unlink",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "unlink",
+      "args": [
+       "Dk_desktop_identifier_0001"
+      ]
+     },
+     {
+      "op": "status"
+     },
+     {
+      "op": "tick"
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/unlink",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 500,
+     "reply": "{}"
+    },
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/unlink",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 500,
+     "reply": "{}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidateName": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidateName": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[],\"pendingUnlinks\":[{\"host\":\"192.168.11.108\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"}}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "unlinkGone",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "unlink",
+      "args": [
+       "Dk_desktop_identifier_0001"
+      ]
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/unlink",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 403,
+     "reply": "{\"error\":\"unpaired\"}"
+    }
+   ],
+   "results": [
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[],\"pendingUnlinks\":[]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  },
+  {
+   "name": "persistFails",
+   "input": {
+    "saved": {
+     "youtube": {
+      "channels": [
+       {
+        "channelId": "UCaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "A"
+       }
+      ]
+     },
+     "sharedSettings": {
+      "language": "ar",
+      "theme": "emerald-sanctuary",
+      "mode": "dark"
+     },
+     "location": {
+      "city": "طنجة",
+      "country": "المغرب",
+      "source": "manual"
+     },
+     "notifications": {
+      "customReminders": []
+     },
+     "syncClocks": {
+      "channels": {
+       "UCaaaaaaaaaaaaaaaaaaaaaa": 1796040000995
+      }
+     }
+    },
+    "state": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":4}]}",
+    "steps": [
+     {
+      "op": "setAutoSync",
+      "args": [
+       false
+      ],
+      "failPersist": 1
+     },
+     {
+      "op": "unlink",
+      "args": [
+       "Dk_desktop_identifier_0001"
+      ],
+      "failPersist": 1
+     },
+     {
+      "op": "tick",
+      "failPersist": 1
+     }
+    ]
+   },
+   "transcript": [
+    {
+     "host": "192.168.11.108",
+     "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "route": "/status",
+     "body": "{\"deviceName\":\"Infinix X6833B\",\"version\":1,\"protocolVersion\":5}",
+     "status": 200,
+     "reply": "{\"protocolVersion\":5,\"desktopName\":\"Desk\"}"
+    }
+   ],
+   "results": [
+    {
+     "error": {
+      "message": "disk full",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "error": {
+      "message": "disk full",
+      "status": null,
+      "code": null,
+      "retryable": null
+     }
+    },
+    {
+     "output": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": null,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "app:sync-conflicts",
+     "payload": {
+      "recoveredStore": false,
+      "autoSync": true,
+      "links": [
+       {
+        "host": "192.168.11.108",
+        "desktopName": "Desk",
+        "link": {
+         "phoneId": "Ph_phone_identifier_00001",
+         "desktopId": "Dk_desktop_identifier_0001",
+         "direction": "two-way",
+         "groups": [
+          "channels",
+          "settings",
+          "wird",
+          "location"
+         ]
+        },
+        "last": null,
+        "protocolMismatch": false
+       }
+      ],
+      "candidateName": null
+     }
+    }
+   ],
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"last\":null}]}",
+   "finalStatus": {
+    "recoveredStore": false,
+    "autoSync": true,
+    "links": [
+     {
+      "host": "192.168.11.108",
+      "desktopName": "Desk",
+      "link": {
+       "phoneId": "Ph_phone_identifier_00001",
+       "desktopId": "Dk_desktop_identifier_0001",
+       "direction": "two-way",
+       "groups": [
+        "channels",
+        "settings",
+        "wird",
+        "location"
+       ]
+      },
+      "last": null,
+      "protocolMismatch": false
+     }
+    ],
+    "candidateName": null
+   },
+   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+  }
+ ]
+}
