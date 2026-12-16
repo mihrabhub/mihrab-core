@@ -16,4 +16,5 @@ chrono-tz = "0.10"
 regex = "1"
 sha2 = "0.10"
 url = "2"
+mihrab-prayer = "1.0.9"
 

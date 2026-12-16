@@ -20,8 +20,8 @@ fn sha(v: &Value) -> String {
 fn wird_engine_matches_javascript() {
     let golden = read("tests/golden/wird-golden.json");
     let mut data = Datasets::default();
-    data.insert("hafs", read("../mihrab-phone/data/quran-meta-hafs.json")).unwrap();
-    data.insert("warsh", read("../mihrab-phone/data/quran-meta-warsh.json")).unwrap();
+    data.insert("hafs", read("../mihrab-legacy/mihrab-phone/data/quran-meta-hafs.json")).unwrap();
+    data.insert("warsh", read("../mihrab-legacy/mihrab-phone/data/quran-meta-warsh.json")).unwrap();
 
     let mut failures = Vec::new();
     for case in golden["cases"].as_array().unwrap() {

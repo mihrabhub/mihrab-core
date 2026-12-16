@@ -40,9 +40,9 @@ fn respond(responses: &Value, url: &str) -> Result<Value, String> {
 #[test]
 fn hadith_engine_matches_javascript() {
     let golden = read("tests/golden/hadith-golden.json");
-    let seeds_v = read("../mihrab-phone/data/seed-hadiths.json");
+    let seeds_v = read("../mihrab-legacy/mihrab-phone/data/seed-hadiths.json");
     let seeds = seeds_v.as_array().unwrap();
-    let sharh = read("../mihrab-phone/data/local-hadith-sharh.json");
+    let sharh = read("../mihrab-legacy/mihrab-phone/data/local-hadith-sharh.json");
     let now = golden["now"].as_str().unwrap();
     let open = |stored: Option<&Value>| Hadiths::open(stored, seeds, Some(&sharh), now).0;
     let base = open(None);
