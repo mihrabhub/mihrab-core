@@ -255,7 +255,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      }
@@ -349,7 +349,7 @@
      "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
      "route": "/exchange",
-     "body": "{\"protocolVersion\":5,\"sequence\":1,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "body": "{\"protocolVersion\":5,\"sequence\":1,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
      "status": 200,
      "reply": "{\"protocolVersion\":5,\"ack\":1,\"changes\":{\"channels\":[{\"channelId\":\"UCbbbbbbbbbbbbbbbbbbbbbb\",\"name\":\"B\"}],\"settings\":{\"language\":\"fr\",\"theme\":\"royal-sapphire\",\"mode\":\"light\"}},\"conflicts\":[],\"details\":[{\"group\":\"channels\",\"note\":\"merged\"}]}"
     },
@@ -367,7 +367,7 @@
      "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
      "route": "/exchange",
-     "body": "{\"protocolVersion\":5,\"sequence\":2,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCbbbbbbbbbbbbbbbbbbbbbb\",\"name\":\"B\"}],\"settings\":{\"language\":\"fr\",\"theme\":\"royal-sapphire\",\"mode\":\"light\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{},\"settings\":{}},\"applied\":{\"channels\":1,\"settings\":1},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "body": "{\"protocolVersion\":5,\"sequence\":2,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCbbbbbbbbbbbbbbbbbbbbbb\",\"name\":\"B\"}],\"settings\":{\"language\":\"fr\",\"theme\":\"royal-sapphire\",\"mode\":\"light\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{},\"settings\":{}},\"applied\":{\"channels\":1,\"settings\":1},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
      "status": 200,
      "reply": "{\"protocolVersion\":5,\"ack\":2,\"changes\":{\"channels\":[{\"channelId\":\"UCbbbbbbbbbbbbbbbbbbbbbb\",\"name\":\"B\"}],\"settings\":{\"language\":\"fr\",\"theme\":\"royal-sapphire\",\"mode\":\"light\"}},\"conflicts\":[],\"details\":[{\"group\":\"channels\",\"note\":\"merged\"}]}"
     }
@@ -556,7 +556,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "491375db709a4212476aceaf643396ca5902f72ca3294e7ddd2c11048723595c"
+   "savedHash": "0fc8a596c98f1360ce937a0f78c973742e399d0e05845842af8a3ddc7245835e"
   },
   {
    "name": "pairChangedLink",
@@ -774,7 +774,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -809,7 +809,7 @@
      "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
      "route": "/exchange",
-     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
      "status": 200,
      "reply": "{\"protocolVersion\":5,\"ack\":5,\"changes\":{\"channels\":[{\"channelId\":\"UCzzzzzzzzzzzzzzzzzzzzzz\",\"name\":\"Z\"}]},\"conflicts\":[\"wird\",\"wird\"],\"details\":[]}"
     }
@@ -908,7 +908,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "42da620e67031b3357ecdbb6ec15eb07f0bfce76554f37f17d606c3a8a80c830"
+   "savedHash": "dd8954b660b85b41653a78ffab07c744eb9099af03bd6bf603376e9c1759ee3c"
   },
   {
    "name": "unauthorized",
@@ -928,7 +928,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -963,7 +963,7 @@
      "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
      "route": "/exchange",
-     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
      "status": 200,
      "reply": "{\"protocolVersion\":5,\"ack\":5,\"changes\":{\"reminders\":[]},\"conflicts\":[],\"details\":[]}"
     }
@@ -1025,7 +1025,7 @@
      }
     }
    ],
-   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"outbox\":{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{}},\"last\":null}]}",
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"outbox\":{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{}},\"last\":null}]}",
    "finalStatus": {
     "recoveredStore": false,
     "autoSync": true,
@@ -1050,7 +1050,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "wrongAck",
@@ -1070,7 +1070,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -1109,7 +1109,7 @@
      "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
      "route": "/exchange",
-     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
      "status": 200,
      "reply": "{\"protocolVersion\":5,\"ack\":99,\"changes\":{},\"conflicts\":[],\"details\":[]}"
     },
@@ -1127,7 +1127,7 @@
      "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
      "route": "/exchange",
-     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
      "status": 200,
      "reply": "{\"protocolVersion\":5,\"ack\":99,\"changes\":{},\"conflicts\":[],\"details\":[]}"
     }
@@ -1242,7 +1242,7 @@
      }
     }
    ],
-   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"outbox\":{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{}},\"last\":null}]}",
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"outbox\":{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{}},\"last\":null}]}",
    "finalStatus": {
     "recoveredStore": false,
     "autoSync": true,
@@ -1267,7 +1267,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "revoked",
@@ -1287,7 +1287,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -1322,7 +1322,7 @@
      "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
      "route": "/exchange",
-     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
      "status": 403,
      "reply": "{\"error\":\"unpaired\"}"
     }
@@ -1408,7 +1408,7 @@
      }
     }
    ],
-   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"outbox\":{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{}}}]}",
+   "finalState": "{\"phoneId\":\"Ph_phone_identifier_00001\",\"links\":[{\"host\":\"192.168.11.108\",\"desktopName\":\"Desk\",\"pin\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"link\":{\"phoneId\":\"Ph_phone_identifier_00001\",\"desktopId\":\"Dk_desktop_identifier_0001\",\"direction\":\"two-way\",\"groups\":[\"channels\",\"settings\",\"wird\",\"location\"],\"token\":\"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\"},\"sequence\":5,\"outbox\":{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{}}}]}",
    "finalStatus": {
     "recoveredStore": false,
     "autoSync": true,
@@ -1432,7 +1432,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "protocol",
@@ -1452,7 +1452,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -1616,7 +1616,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "networkDown",
@@ -1636,7 +1636,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -1749,7 +1749,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "autoSyncOff",
@@ -1769,11 +1769,11 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "device",
-      "lat": 35.76,
-      "lng": -5.83
+      "lat": 34.02,
+      "lng": -6.84
      },
      "notifications": {
       "customReminders": []
@@ -1825,7 +1825,7 @@
      "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
      "route": "/exchange",
-     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"location\",\"groups\":{\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"location\",\"groups\":{\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
      "status": 200,
      "reply": "{\"protocolVersion\":5,\"ack\":5,\"changes\":{},\"conflicts\":[],\"details\":[]}"
     },
@@ -1972,7 +1972,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "50400ca771bf216c1322bb3f0c69b4fb4ba8b02df6830e610ac996a5b8a74ad3"
+   "savedHash": "4151c74bdf44d4bfd431bb2e4906217f88de957ba1220ef817d4938fc33ac164"
   },
   {
    "name": "resolution",
@@ -1992,7 +1992,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -2037,7 +2037,7 @@
      "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
      "route": "/exchange",
-     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"resolution\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":\"phone\"}},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"settings\":{\"language\":\"ar\",\"theme\":\"emerald-sanctuary\",\"mode\":\"dark\"},\"wird\":{\"riwaya\":\"hafs\",\"notificationMode\":\"both\",\"reading\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"20:30\",\"currentPosition\":{\"juzNumber\":1,\"hizbNumber\":1,\"rubNumber\":1,\"surahNumber\":1,\"pageNumber\":1},\"mode\":\"sequential\",\"afterIshaMinutes\":30},\"hifz\":{\"unit\":\"juz\",\"amount\":1,\"customTimeEnabled\":false,\"customTime\":\"05:45\",\"currentPosition\":{\"juzNumber\":29,\"hizbNumber\":58,\"rubNumber\":231,\"surahNumber\":78,\"pageNumber\":582},\"rangeStart\":29,\"rangeEnd\":30,\"afterFajrMinutes\":30}},\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"resolution\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":\"phone\"}},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
      "status": 200,
      "reply": "{\"protocolVersion\":5,\"ack\":5,\"changes\":{},\"conflicts\":[],\"details\":[]}"
     }
@@ -2130,7 +2130,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "configure",
@@ -2150,7 +2150,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -2212,7 +2212,7 @@
      "pin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
      "token": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
      "route": "/exchange",
-     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"location\":{\"city\":\"طنجة\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
+     "body": "{\"protocolVersion\":5,\"sequence\":5,\"scope\":\"all\",\"groups\":{\"channels\":[{\"channelId\":\"UCaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"A\"}],\"location\":{\"city\":\"الرباط\",\"country\":\"المغرب\"}},\"clocks\":{\"channels\":{\"UCaaaaaaaaaaaaaaaaaaaaaa\":1796040000995}},\"applied\":{},\"deviceName\":\"Infinix X6833B\",\"version\":1}",
      "status": 200,
      "reply": "{\"protocolVersion\":5,\"ack\":5,\"changes\":{},\"conflicts\":[],\"details\":[]}"
     }
@@ -2307,7 +2307,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "configureBadReply",
@@ -2327,7 +2327,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -2400,7 +2400,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "dropLocation",
@@ -2420,7 +2420,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -2518,7 +2518,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "unlink",
@@ -2538,7 +2538,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -2631,7 +2631,7 @@
     "links": [],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "unlinkGone",
@@ -2651,7 +2651,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -2703,7 +2703,7 @@
     "links": [],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   },
   {
    "name": "persistFails",
@@ -2723,7 +2723,7 @@
       "mode": "dark"
      },
      "location": {
-      "city": "طنجة",
+      "city": "الرباط",
       "country": "المغرب",
       "source": "manual"
      },
@@ -2867,7 +2867,7 @@
     ],
     "candidateName": null
    },
-   "savedHash": "c49f1ecc6f77ea146a165474b63502a382edd6a0debb8c9189fd3a388908f518"
+   "savedHash": "ed522031732174dc71c84193ddef4c6517e960eab4a596d6c09f73157bae2646"
   }
  ]
 }

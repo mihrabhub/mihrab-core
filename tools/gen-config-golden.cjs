@@ -111,7 +111,7 @@ for (const [a, b] of editCases) {
 const saved = [
   undefined,
   {},
-  { location: { city: 'طنجة', lat: 35.76 }, notifications: { prePrayerMinutes: 10 } },
+  { location: { city: 'الرباط', lat: 34.02 }, notifications: { prePrayerMinutes: 10 } },
   { youtube: { channels: [channel('UC6vT9L5A1pD0vA-ZfOaQG6w', 'قناة الدروس الإسلامية المختارة'), channel('UCx', 'X')] } },
   { screenLock: { enabled: true }, accessibility: { reduceMotion: true }, sharedSettings: { language: 'fr' } },
 ];

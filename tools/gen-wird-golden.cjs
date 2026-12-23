@@ -70,7 +70,7 @@ async function record(name, saved, op, { now, full = false } = {}) {
 const op = (spec, fn) => Object.assign(fn, { spec });
 
 // ---- settings to start from -----------------------------------------------------------------------------
-const loc = (timeZone) => ({ location: { city: 'طنجة', lat: 35.76, lng: -5.83, timeZone } });
+const loc = (timeZone) => ({ location: { city: 'الرباط', lat: 34.02, lng: -6.84, timeZone } });
 const W = (quranWird, tz = 'Africa/Casablanca') => ({ ...loc(tz), quranWird });
 const bookmark = (riwaya, surah, ayah) => ({ riwaya, surah, ayah, rangeStart: 10, rangeEnd: 20, spreadStart: 0 });
 const savedSets = {

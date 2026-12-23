@@ -34,11 +34,11 @@ function day(dateIso, zone, times, isFriday = false, extra = {}) {
     },
   };
 }
-const tangier = (d, friday) => day(d + 'T12:00:00Z', 'Africa/Casablanca', {
+const rabat = (d, friday) => day(d + 'T12:00:00Z', 'Africa/Casablanca', {
   fajr: d + 'T06:21:00Z', sunrise: d + 'T07:51:00Z', dhuhr: d + 'T13:17:40Z', asr: d + 'T15:51:00Z', maghrib: d + 'T18:13:00Z', isha: d + 'T19:35:00Z',
 }, friday);
-const days = [tangier('2026-11-29'), tangier('2026-11-30'), tangier('2026-12-01'), tangier('2026-12-02', false), tangier('2026-12-03')];
-const fridayDays = [tangier('2026-12-03'), tangier('2026-12-04', true), tangier('2026-12-05'), tangier('2026-12-06')];
+const days = [rabat('2026-11-29'), rabat('2026-11-30'), rabat('2026-12-01'), rabat('2026-12-02', false), rabat('2026-12-03')];
+const fridayDays = [rabat('2026-12-03'), rabat('2026-12-04', true), rabat('2026-12-05'), rabat('2026-12-06')];
 const nyDays = ['2026-03-07', '2026-03-08', '2026-03-09', '2026-03-10'].map((d) => day(d + 'T17:00:00Z', 'America/New_York', {
   fajr: d + 'T10:40:00Z', dhuhr: d + 'T17:10:00Z', asr: d + 'T20:20:00Z', maghrib: d + 'T23:05:00Z', isha: d + 'T00:25:00Z',
 }));
@@ -82,7 +82,7 @@ const configs = {
 
   // ---- full alarm plans (schedulePrayerAlarms) ----------------------------------------------------------
   const scenarios = [
-    ['tangier', days, NOW, days[1]],
+    ['rabat', days, NOW, days[1]],
     ['friday', fridayDays, RealDate.parse('2026-12-04T05:00:00Z'), fridayDays[1]],
     ['newYorkDst', nyDays, RealDate.parse('2026-03-08T05:00:00Z'), nyDays[1]],
     ['moroccoCutover', moroccoBefore, RealDate.parse('2026-09-19T10:00:00Z'), moroccoBefore[1]],

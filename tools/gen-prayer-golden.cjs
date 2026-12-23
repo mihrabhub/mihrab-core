@@ -47,7 +47,7 @@ for (const v of ['MA', 'ma', 'المغرب', 'Morocco', ' morocco ', 'IL', 'إس
 for (const code of ['MA', 'SA', 'US', 'XK', 'zz', ''])
   cases.push({ fn: 'method', input: code, output: geo.methodForCountry(code) });
 const locations = [
-  {}, { lat: 35.76, lng: -5.83, country: 'المغرب' }, { lat: '33.57', lng: '-7.59', countryCode: 'MA', city: 'الدار البيضاء' },
+  {}, { lat: 34.02, lng: -6.84, country: 'المغرب' }, { lat: '33.57', lng: '-7.59', countryCode: 'MA', city: 'الدار البيضاء' },
   { lat: 21.42, lng: 39.82, countryCode: 'SA', timeZone: 'Asia/Riyadh', calculationMethod: 'Egyptian' },
   { lat: 40.7, lng: -74, country: 'United States' }, { lat: 91, lng: 0 }, { lat: 'abc', lng: 0 }, { lat: '', lng: null, countryCode: 'EG' },
   { lat: 10, lng: 10, timeZone: 'Mars/Olympus' }, { lat: 10, lng: 10, calculationMethod: 'Bogus' }, { lat: 59.9, lng: 10.75, countryCode: 'NO' },
@@ -68,7 +68,7 @@ for (const [loc, date] of [[{ lat: 1, lng: 2, calculationMethod: 'Habous', timeZ
 
 // ---- prayer days ------------------------------------------------------------------------------------------
 const places = [
-  city('MA', 'rabat'), city('MA', 'tangier'), city('SA', 'mecca'), city('SA', 'riyadh'), city('EG', 'cairo'), city('JO', 'amman'),
+  city('MA', 'rabat'), city('SA', 'mecca'), city('SA', 'riyadh'), city('EG', 'cairo'), city('JO', 'amman'),
   city('AE', 'dubai'), city('TR', 'istanbul'), city('PK', 'karachi'), city('US', 'new-york'), city('GB', 'london'), city('NO', 'oslo'),
   city('IS', 'reykjavik'), city('ID', 'jakarta'), city('KI'), city('NZ', 'auckland'), city('DZ', 'algiers'), city('FR', 'paris'),
 ];

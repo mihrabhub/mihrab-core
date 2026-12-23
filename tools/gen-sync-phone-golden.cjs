@@ -76,7 +76,7 @@ async function scenario(name, { saved = null, state = null, steps, desktop }) {
     storage,
     sharedSettings: () => storage.getConfig().sharedSettings || sharedDefault,
     saveSettings: async (patch, fromSync) => storage.saveConfig(patch, fromSync),
-    prayerEngine: { getLocation: () => ({ city: 'طنجة', country: 'المغرب', countryCode: 'MA', lat: 35.7595, lng: -5.834, timeZone: 'Africa/Casablanca' }) },
+    prayerEngine: { getLocation: () => ({ city: 'الرباط', country: 'المغرب', countryCode: 'MA', lat: 34.0209, lng: -6.8416, timeZone: 'Africa/Casablanca' }) },
     events: { emit: (name, payload) => events.push({ name, payload: clone(payload) }) },
   };
   const sync = new MobileLocalSync(api, native);
@@ -123,7 +123,7 @@ function desktopWith({ link, changes = {}, conflicts = [], details = [], statusN
     }
   };
 }
-const channelsSaved = { youtube: { channels: [{ channelId: 'UCaaaaaaaaaaaaaaaaaaaaaa', name: 'A' }] }, sharedSettings: sharedDefault, location: { city: 'طنجة', country: 'المغرب', source: 'manual' } };
+const channelsSaved = { youtube: { channels: [{ channelId: 'UCaaaaaaaaaaaaaaaaaaaaaa', name: 'A' }] }, sharedSettings: sharedDefault, location: { city: 'الرباط', country: 'المغرب', source: 'manual' } };
 const pairSteps = (dir = 'two-way', groups = ['channels', 'settings', 'wird', 'location']) => [
   { op: 'pair', args: [JSON.stringify(offer()), dir, groups] },
   { op: 'finish' },
@@ -195,7 +195,7 @@ const pairSteps = (dir = 'two-way', groups = ['channels', 'settings', 'wird', 'l
     saved: syncSaved, state: linkedState(), steps: [{ op: 'tick' }], desktop: () => ({ status: 0, body: '', throws: 'ECONNREFUSED' }),
   }));
   s.push(await scenario('autoSyncOff', {
-    saved: { ...syncSaved, location: { city: 'طنجة', country: 'المغرب', source: 'device', lat: 35.76, lng: -5.83 } },
+    saved: { ...syncSaved, location: { city: 'الرباط', country: 'المغرب', source: 'device', lat: 34.02, lng: -6.84 } },
     state: linkedState({ autoSync: true }),
     steps: [{ op: 'setAutoSync', args: [false] }, { op: 'tick', args: [{ automatic: true }] }, { op: 'tick', args: [{ statusOnly: true }] }],
     desktop: desktopWith({ statusName: 'Renamed PC' }),

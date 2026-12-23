@@ -51,7 +51,7 @@ impl Host for Replay {
         (true, false)
     }
     fn prayer_location(&mut self) -> Value {
-        json!({"city": "طنجة", "country": "المغرب", "countryCode": "MA", "lat": 35.7595, "lng": -5.834, "timeZone": "Africa/Casablanca"})
+        json!({"city": "الرباط", "country": "المغرب", "countryCode": "MA", "lat": 34.0209, "lng": -6.8416, "timeZone": "Africa/Casablanca"})
     }
     fn config_for_sync(&mut self) -> Value {
         let mut c = config::get_config(Platform::Phone, self.saved.as_ref()).config;
