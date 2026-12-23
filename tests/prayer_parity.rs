@@ -1,5 +1,6 @@
 //! Golden parity with the JavaScript geography and prayer-day engine (tools/gen-prayer-golden.cjs) on the real
-//! geography data.
+//! geography data. The times are mihrab-prayer's; after a library update, `MIHRAB_UPDATE_GOLDEN=1 cargo test` rewrites
+//! the expected values; review the diff before keeping it.
 use mihrab_core::geography::{self, Geography};
 use mihrab_core::prayer_day::prayer_day;
 use serde_json::{json, Value};
@@ -24,7 +25,9 @@ fn prayer_engine_matches_javascript() {
         }
     }
     let geo = Geography::new(&countries, cities).unwrap();
-    let golden = read(&root.join("tests/golden/prayer-golden.json"));
+    let path = root.join("tests/golden/prayer-golden.json");
+    let mut golden = read(&path);
+    let mut updates = Vec::new();
     let ms = |s: &str| chrono::DateTime::parse_from_rfc3339(s).unwrap().timestamp_millis() as f64;
     // The generator ran in a UTC process: that is the device zone it fell back to.
     let device = "UTC";
@@ -65,10 +68,20 @@ fn prayer_engine_matches_javascript() {
         };
         let (a, e) = (render(&actual), render(&expected));
         if a != e {
+            if let Ok(v) = &actual {
+                updates.push((i, v.clone()));
+            }
             let at = a.chars().zip(e.chars()).position(|(x, y)| x != y).unwrap_or(0);
             let w = |s: &str| s.chars().skip(at.saturating_sub(80)).take(220).collect::<String>();
             failures.push(format!("#{i} {} {}\n    js   …{}\n    rust …{}", c["fn"], c.get("name").unwrap_or(&Value::Null), w(&e), w(&a)));
         }
+    }
+    if std::env::var_os("MIHRAB_UPDATE_GOLDEN").is_some() {
+        for (i, v) in updates {
+            golden["cases"][i]["output"] = v;
+        }
+        std::fs::write(&path, format!("{golden}\n")).unwrap();
+        return;
     }
     assert!(failures.is_empty(), "{} of {} differ:\n{}", failures.len(), golden["cases"].as_array().unwrap().len(), failures.join("\n"));
 }

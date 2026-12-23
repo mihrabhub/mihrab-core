@@ -1,9 +1,9 @@
-//! Reference-compatible USNO event solver and application routing.
+//! Application routing: which method a place gets. Every time is computed by mihrab-prayer.
 use chrono::{NaiveDate, TimeZone, Utc};
 use chrono_tz::Tz;
+use mihrab_prayer::{Asr, HighLatitudeRule, Location, MethodPreset, PrayerEngine, RoundingMode, Rules, Settings};
 use serde_json::{json, Value};
 use std::sync::OnceLock;
-const DAY: f64 = 86400000.;
 const MIN: f64 = 60000.;
 const RAD: f64 = std::f64::consts::PI / 180.;
 pub(crate) fn profiles() -> &'static Value {
@@ -15,108 +15,6 @@ fn text<'a>(v: &'a Value, k: &str, d: &'a str) -> &'a str {
 }
 fn num(v: &Value, k: &str, d: f64) -> f64 {
     v[k].as_f64().unwrap_or(d)
-}
-fn eot(ms: f64) -> f64 {
-    let d = (ms - 946728000000.) / DAY;
-    let a = (357.529 + 0.98560028 * d).rem_euclid(360.) * RAD;
-    let q = (280.459 + 0.98564736 * d).rem_euclid(360.);
-    let l = (q + 1.915 * a.sin() + 0.020 * (2. * a).sin()).rem_euclid(360.) * RAD;
-    let e = (23.439 - 0.00000036 * d) * RAD;
-    let ra = ((e.cos() * l.sin()).atan2(l.cos()) / RAD).rem_euclid(360.);
-    ((q - ra + 180.).rem_euclid(360.) - 180.) * 4.
-}
-fn transit(mean: f64) -> f64 {
-    let mut t = mean;
-    for _ in 0..4 {
-        t = mean - eot(t) * MIN;
-    }
-    t
-}
-fn root(mut a: f64, mut b: f64, f: impl Fn(f64) -> f64, rising: bool) -> Option<f64> {
-    let s = if rising { 1. } else { -1. };
-    if s * f(a) >= 0. || s * f(b) <= 0. {
-        return None;
-    }
-    while b - a > 50. {
-        let m = (a + b) / 2.;
-        if s * f(m) < 0. {
-            a = m
-        } else {
-            b = m
-        }
-    }
-    Some((a + b) / 2.)
-}
-fn turning(center: f64, lat: f64, lng: f64, max: bool) -> f64 {
-    let mut a = center - DAY / 6.;
-    let mut b = center + DAY / 6.;
-    let s = if max { 1. } else { -1. };
-    while b - a > 1000. {
-        let f = (2. * a + b) / 3.;
-        let g = (a + 2. * b) / 3.;
-        if s * super::calibrated::horizontal(f, lat, lng).0
-            < s * super::calibrated::horizontal(g, lat, lng).0
-        {
-            a = f
-        } else {
-            b = g
-        }
-    }
-    (a + b) / 2.
-}
-fn solar(mean: f64, lat: f64, lng: f64, alt: f64, rising: bool) -> Option<f64> {
-    let noon = transit(mean);
-    let refine = lat.abs() >= 60. && lat.abs() < 90.;
-    let before = transit(mean - DAY / 2.);
-    let after = transit(mean + DAY / 2.);
-    let peak = if refine {
-        turning(noon, lat, lng, true)
-    } else {
-        noon
-    };
-    let a = if rising {
-        if refine {
-            turning(before, lat, lng, false)
-        } else {
-            before
-        }
-    } else {
-        peak
-    };
-    let b = if rising {
-        peak
-    } else if refine {
-        turning(after, lat, lng, false)
-    } else {
-        after
-    };
-    root(
-        a,
-        b,
-        |t| super::calibrated::horizontal(t, lat, lng).0 - alt,
-        rising,
-    )
-}
-fn midday(date: NaiveDate, tz: Tz, lng: f64) -> Result<f64, String> {
-    let mean = date
-        .and_hms_opt(0, 0, 0)
-        .unwrap()
-        .and_utc()
-        .timestamp_millis() as f64
-        + (720. - lng * 4.) * MIN;
-    for d in [0., -1., 1.] {
-        let candidate = mean + d * DAY;
-        let t = Utc
-            .timestamp_millis_opt(transit(candidate) as i64)
-            .single()
-            .ok_or("Invalid instant")?
-            .with_timezone(&tz)
-            .date_naive();
-        if t == date {
-            return Ok(candidate);
-        }
-    }
-    Err("No solar noon on the selected civil date".into())
 }
 pub fn calculate_app_day(input: &Value) -> Result<Value, String> {
     let mut input = input.clone();
@@ -186,10 +84,10 @@ pub fn calculate_app_day(input: &Value) -> Result<Value, String> {
     }
     let fangle = num(profile, "fajrAngle", 18.);
     let iangle = profile["isha"]["angle"].as_f64();
-    let factor = if text(&input, "madhab", text(profile, "madhab", "shafi")) == "hanafi" {
-        2.
+    let asr = if text(&input, "madhab", text(profile, "madhab", "shafi")) == "hanafi" {
+        Asr::Hanafi
     } else {
-        1.
+        Asr::Shafii
     };
     let ramadan = if let Some(r) = input["ramadan"].as_bool() {
         r
@@ -203,86 +101,52 @@ pub fn calculate_app_day(input: &Value) -> Result<Value, String> {
             "Ramadan date outside supported calendar 1900..2100; supply ramadan explicitly",
         )?
     };
-    let mean = midday(date, tz, lng)?;
-    let noon = transit(mean);
     let height = num(&input, "horizonElevationMetres", 0.);
     if height < 0. || !height.is_finite() {
         return Err("Invalid elevation".into());
     }
-    let horizon = -0.833 - (6371000. / (6371000. + height)).acos() / RAD;
-    let sunrise = solar(mean, lat, lng, horizon, true);
-    let sunset = solar(mean, lat, lng, horizon, false);
-    let mut fajr = solar(mean, lat, lng, -fangle, true);
-    let mut isha = if let Some(i) = iangle {
-        solar(mean, lat, lng, -i, false)
-    } else {
-        let n = if ramadan {
-            num(
-                &profile["isha"],
-                "ramadanMinutes",
-                num(&profile["isha"], "minutes", 90.),
-            )
-        } else {
-            num(&profile["isha"], "minutes", 90.)
-        };
-        sunset.map(|s| s + n * MIN)
-    };
+    // The horizon of the app's own methods: 50' plus the geometric dip.
+    let horizon = 0.833 + (6371000. / (6371000. + height)).acos() / RAD;
     let high = text(
         &input,
         "highLatitudeRule",
         if lat.abs() >= 48. { "angle" } else { "none" },
     );
-    if !["none", "angle", "middle", "seventh"].contains(&high) {
-        return Err("Unknown high-latitude rule".into());
-    }
-    if high != "none" {
-        let portion = |a| match high {
-            "middle" => 0.5,
-            "seventh" => 1. / 7.,
-            _ => a / 60.,
-        };
-        if fajr.is_none() {
-            if let (Some(s), Some(prev)) = (sunrise, solar(mean - DAY, lat, lng, horizon, false)) {
-                if prev < s {
-                    fajr = Some(s - (s - prev) * portion(fangle))
-                }
-            }
-        }
-        if isha.is_none() {
-            if let (Some(s), Some(next), Some(i)) =
-                (sunset, solar(mean + DAY, lat, lng, horizon, true), iangle)
-            {
-                if next > s {
-                    isha = Some(s + (next - s) * portion(i))
-                }
-            }
-        }
-    }
-    let after = transit(mean + DAY / 2.);
-    let after = if lat.abs() >= 60. && lat.abs() < 90. {
-        turning(after, lat, lng, false)
-    } else {
-        after
+    let high = match high {
+        "none" => HighLatitudeRule::None,
+        "angle" => HighLatitudeRule::AngleBased,
+        "middle" => HighLatitudeRule::MiddleOfTheNight,
+        "seventh" => HighLatitudeRule::OneSeventhOfTheNight,
+        _ => return Err("Unknown high-latitude rule".into()),
     };
-    let asr = root(
-        noon,
-        after,
-        |t| {
-            let (alt, dec, _) = super::calibrated::horizontal(t, lat, lng);
-            if alt <= 0. {
-                return alt - 1.;
-            }
-            let shadow = ((lat - dec).abs() * RAD).tan();
-            alt - (1. / (factor + shadow)).atan() / RAD
-        },
-        false,
-    );
-    let times = [fajr, sunrise, Some(noon), asr, sunset, isha];
+    // The method's own values, all of them given: the seconds are kept, and height is already in the horizon.
+    let mut settings = Settings::new()
+        .fajr_angle(fangle)
+        .asr(asr)
+        .high_latitude(high)
+        .rounding(RoundingMode::None)
+        .method_offsets(false)
+        .elevation(false)
+        .sunrise_dip(horizon)
+        .sunset_dip(horizon);
+    settings = if let Some(angle) = iangle {
+        settings.isha_angle(angle)
+    } else {
+        let minutes = num(&profile["isha"], "minutes", 90.);
+        settings.isha_interval(if ramadan { num(&profile["isha"], "ramadanMinutes", minutes) } else { minutes })
+    };
+    let rules = Rules::using([MethodPreset::Mwl.into()]).with(settings);
+    let day = PrayerEngine::new(rules)
+        .day(&Location::new(lat, lng, zone), date)
+        .map_err(|e| e.to_string())?;
+    let mut times = day.times().map(|t| t.timestamp_ms);
+    // No shadow to measure while the sun is under the horizon (polar night), so no asr.
+    times[3] = times[3].filter(|&t| mihrab_prayer::sun_horizontal(t as f64, lat, lng).0 > 0.);
     let keys = ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"];
     let mut prayers = serde_json::Map::new();
     for (i, p) in keys.iter().enumerate() {
         let value = if let Some(t) = times[i] {
-            let ms = (t + 0.5).floor() + num(&input["adjustments"], p, 0.) * MIN;
+            let ms = t as f64 + num(&input["adjustments"], p, 0.) * MIN;
             let instant = Utc
                 .timestamp_millis_opt(ms as i64)
                 .single()
@@ -304,7 +168,18 @@ mod tests {
     use super::*;
     #[test]
     fn golden_reference_world_cities() {
-        let rows: Value = serde_json::from_str(include_str!("golden.json")).unwrap();
+        let mut rows: Value = serde_json::from_str(include_str!("golden.json")).unwrap();
+        // After a library update: rewrites the expected values; review the diff before keeping it.
+        if std::env::var_os("MIHRAB_UPDATE_GOLDEN").is_some() {
+            for row in rows.as_array_mut().unwrap() {
+                let out = calculate_app_day(&row["input"]).unwrap();
+                for p in ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"] {
+                    row["expected"][p] = json!({ "timeMs": out["prayers"][p]["timeMs"], "time24": out["prayers"][p]["time24"] });
+                }
+            }
+            let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("src/solar/golden.json");
+            std::fs::write(path, format!("{rows}\n")).unwrap();
+        }
         let mut failures = Vec::new();
         let mut n = 0;
         for row in rows.as_array().unwrap() {
