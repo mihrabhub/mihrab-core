@@ -1,28 +1,269 @@
-Mihrab Non-Commercial Islamic Waqf License
+Mihrab Waqf Source-Available License
+Version 2.0
 
-Copyright (c) 2026 MihrabHub (https://mihrabhub.com)
+Copyright (c) 2026 Mihrab Team
 
-This project is dedicated as a Waqf (ongoing charity) for the sake of Allah Almighty for Muslims worldwide.
+Preamble
 
-1. Permitted Uses (Strictly Non-Commercial)
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software, source code, and associated documentation files (the "Software"), to use, study, modify, copy, and redistribute the Software, strictly subject to ALL of the following conditions:
-  (a) Ethical & Islamic Purpose: The Software and any derivative work must be used strictly in ways that please Allah Almighty and do not violate Islamic principles.
-  (b) Strictly Non-Commercial: The Software may only be used, distributed, or adapted for non-commercial purposes.
-  (c) License Inclusion: A copy of this official LICENSE file from the repository MUST be included in all copies, redistributions, or substantial portions of the Software.
-  (d) Attribution: Clear attribution to MihrabHub (https://mihrabhub.com) MUST be preserved and displayed in any non-commercial project, redistribution, or derivative work that uses or builds upon this Software.
+Mihrab is dedicated as a Waqf (ongoing charity) for the sake of Allah
+Almighty for Muslims worldwide. Its source code is made available so that
+others may learn from it and build on it, under the binding conditions
+below. Mihrab is source-available software; it is not "open source" as that
+term is defined by the Open Source Initiative.
 
-2. Strictly Prohibited Uses (No Commercial Use)
-Commercial use of this Software is STRICTLY PROHIBITED without exception. You may NOT:
-  (a) Use, incorporate, bundle, or consume any of the Software's code, assets, data, translations, audio metadata, or files in any commercial product, paid application, subscription service, ad-supported product, or for-profit project.
-  (b) Sell, sublicense, rent, lease, or otherwise monetize the Software or any derivative work based on it.
+In this License, "the Software" means the Mihrab source code, assets, data,
+translations, documentation and every other file in this repository, except
+the third-party components described in Section 12, which remain under their
+own licenses.
+A "Derivative Work" means any modified version of the Software, any work
+that includes a substantial part of it, and any build or redistribution of
+it. "You" means any person or organization exercising the permissions below.
+"Mihrab Team" means the maintainers and owners of the official Mihrab
+repository at https://github.com/mihrabhub.
 
-  Note: If you need the Mihrab prayer-time calculation engine for a commercial or paid product, use the official standalone library `mihrab-prayer` (https://github.com/mihrabhub/mihrab-prayer) under the Mihrab Calibration Engine License 1.0.
+1. Permission
 
-3. Voluntary Support
-Voluntary, non-commercial donations to support ongoing maintenance are permitted provided they are spent in ways that please Allah Almighty and never gate features, content, or access behind payment.
+Permission is granted, free of charge, to use, study, copy, modify and
+redistribute the Software and Derivative Works, provided that You comply
+with every condition of this License. Any breach of a core restriction
+(Sections 2, 3, 6, 9 or 10) ends all permissions granted to You
+automatically and immediately. For an unintentional formal breach (such as
+attribution, NOTICE or documentation under Sections 5, 8 or 12), You have
+30 days from notice to cure the breach before Your permissions terminate.
 
-4. Third-Party Components
-Third-party libraries, Quranic text/audio sources, Hadith sources, and data files remain subject to their own respective licenses and attributions.
+2. Non-Commercial Use Only
 
-5. Disclaimer
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+2.1 You may not sell the Software or any Derivative Work, charge for it,
+    offer it through a subscription, place any feature or content behind a
+    payment, or include any part of the Software in a product or service run
+    for profit.
+
+2.2 Donations are permitted, provided that a donation never unlocks a
+    feature, removes a limit, grants any advantage inside the application,
+    or is converted into credits, points or any other consumable.
+
+3. No Advertising, No Tracking, and Protection of User Data
+
+3.1 A Derivative Work must not display advertising of any kind, including
+    banners, interstitials, sponsored content and paid promotions.
+
+3.1A Definitions used in this Section:
+    (a) "User Data" means anything the user enters into the application,
+        and anything that concerns the user, their device or their location.
+    (b) A "Public Content Download" is a request that does not differ from
+        one user to another requesting the same content, and carries no User
+        Data in its address, body or headers, such as downloading a price
+        file, a recitation file or a book catalog. Which public file is
+        requested is not User Data. A Public Content Download is permitted
+        without notice or consent, and it is not storage of User Data under
+        3.3.
+    (c) The IP address and the technical data that any network connection
+        necessarily reveals are not User Data sent by the Derivative Work,
+        provided they are not used to identify, track or profile the user.
+
+3.2 A Derivative Work must not include analytics, tracking or profiling
+    code, and must not collect, transmit or share any User Data with any
+    third party, whether in the user interface or in the background. The
+    only exception is data the user personally sends, by a clear action of
+    their own, to a service they chose (for example a report, or a message
+    to an AI assistant provider the user configured). For an AI assistant
+    provider:
+    (a) any automatically attached context must be limited to the minimum
+        necessary to fulfill the user's request, and must not send bloated
+        or unnecessary context that wastes the user's paid tokens; no
+        request may be sent except upon the user's explicit action; and
+    (b) the Derivative Work must preserve the dual API-key storage model
+        (temporary session-only storage, or optional persistent storage
+        encrypted locally on the device), and must never leak, log or send
+        the user's API key to any server other than the exact provider
+        endpoint configured by the user.
+
+3.3 A Derivative Work must not store any User Data on a server or cloud
+    service unless, before any data is sent, it tells the user clearly what
+    data will be stored, where, for what purpose and for how long, and the
+    user gives explicit consent by an action of their own. Consent must not
+    be assumed, pre-selected or made a condition for using features that
+    do not need the server. The user must be able to withdraw consent and
+    have the stored data deleted at any time. This duty to delete applies
+    only to whoever stores User Data on a server they operate or control.
+
+3.4 "Sensitive Data" means the user's location (including coordinates,
+    city and address) and the user's financial data (including balances,
+    amounts entered in the zakat calculator, its results, and money
+    records). In a Derivative Work, Sensitive Data must be processed and
+    stored only on the user's device. It must never leave the device over
+    the public internet (WAN), in any form, including encrypted, anonymized
+    or aggregated form, and the consent described in 3.3 does not permit
+    it. The only exceptions are:
+    (a) when the user personally exports or shares it by a clear action,
+        each time, knowing what it contains. When Sensitive Data is attached
+        automatically to something the user sends (for example the context of
+        a report), the user must also see it and be able to change or remove
+        it before sending;
+    (b) the device's own backup system, when the user has enabled it;
+    (c) a technical report the user sends, under all of these conditions:
+        (i)   only the country, city, time zone and, for zakat, the
+              country and currency are attached, never coordinates;
+        (ii)  it is never sent through a public repository or public issue
+              tracker (such as GitHub Issues);
+        (iii) if sent through a third-party private channel (such as Google
+              Forms), the data is encrypted on the device with a public key
+              before sending so that the channel host cannot read or store
+              it in plaintext, and only the maintainers of the Derivative
+              Work hold the private key; if sent directly to a dedicated
+              server operated by the maintainers of the Derivative Work,
+              encrypted transport (HTTPS/TLS) is sufficient without custom
+              payload encryption;
+        (iv)  before sending, the user is clearly informed of what will be
+              sent and where, and gives explicit, deliberate consent each
+              time (with nothing pre-selected) via a clear confirmation
+              step; if the user declines, the report is sent without them;
+              and
+        (v)   the data is used only to fix the reported problem; and
+    (d) synchronization between the user's own devices strictly over a
+        local area network (LAN), never over WAN, using a mandatory
+        authenticated local handshake over the latest available TLS
+        protocol with strict anti-downgrade protection (no TLS version
+        downgrade permitted).
+
+3.5 Any breach of this Section ends Your permissions immediately.
+
+4. Separate Identity
+
+4.1 The name "MihrabHub" ("محراب هب"), its translations and
+    transliterations, and the Mihrab logo and icons are not licensed to
+    You. The common Arabic word "mihrab" (محراب) itself is not claimed. A
+    Derivative Work that is distributed to others must:
+    (a) use a name that does not contain "MihrabHub" or anything
+        confusingly similar to it, in any language; a name that contains
+        the word "mihrab" must be clearly distinct from "MihrabHub" and
+        must not be presented together with the Mihrab logo or icons;
+    (b) use its own logo;
+    (c) use its own application identifier (package name); and
+    (d) not present itself, in any store listing, website or other
+        material, as the original Mihrab application or as an official,
+        endorsed or affiliated version of it.
+
+4.2 Redistributing the Software as a standalone application on app stores
+    without substantive functional, content or technical modifications is
+    prohibited. Cosmetic re-skinning (changing only the name, logo, colors
+    or rebuilding without meaningful additions) does not constitute a
+    substantive modification.
+
+5. Attribution
+
+5.1 A Derivative Work must display the following notice, unchanged, in its
+    "About" screen or its nearest equivalent, visible to every user and not
+    hidden, disabled or removed:
+
+        Based on Mihrab (https://mihrabhub.com). This is a modified
+        version and is not affiliated with or endorsed by the Mihrab
+        project.
+
+    A translation of this notice into the language of the user interface
+    must be shown next to it.
+
+5.2 The same notice must appear in the description of every store listing
+    of the Derivative Work.
+
+5.3 The source of a Derivative Work must contain, at its root, this LICENSE
+    file unchanged and a NOTICE file containing the notice in 5.1.
+
+6. Support Links
+
+You must remove every donation and support link of the Mihrab project from
+a Derivative Work. You must not collect donations in the name of Mihrab or
+suggest that donations reach the Mihrab project.
+
+7. Hosted Services
+
+7.1 The Mihrab project hosts services and files used by the application,
+    including its data crawler (prices, calendar data, book catalog) and
+    its recitation files. A Derivative Work must not request, read or
+    depend on any service, file or address hosted by the Mihrab project.
+
+7.2 A Derivative Work that needs such services must host its own copy of
+    them, or build its own, under its own accounts and servers.
+
+8. Modified Algorithms
+
+If You modify any calculation of the Software, including prayer times, the
+Qibla direction, the Hijri calendar and the zakat calculator, You must
+remove from the Derivative Work every link to the Mihrab documentation of
+that calculation, and You must not attribute its results to the Mihrab
+project.
+
+9. Integrity of Religious Texts
+
+9.1 The text of the Quran must not be altered in any way.
+
+9.2 Hadith, translations and commentaries must keep their attribution to
+    their sources, and their text must not be altered.
+
+9.3 Content You add must be attributed to You, not to the Mihrab project.
+
+10. Purpose Consistent with Islam
+
+The Software and Derivative Works must not be used for any purpose that
+contradicts Islam. Without limiting this, the following are prohibited:
+  (a) content that mocks, insults or attacks Islam, its sacred texts or
+      Muslims;
+  (b) promoting gambling, interest-based (riba) products, alcohol or drugs;
+  (c) indecent images, video or other indecent content;
+  (d) distorting religious texts, or attributing statements to anyone who
+      did not say them;
+  (e) deceiving users, or collecting anything from them without their
+      knowledge.
+
+11. Source Availability of Derivative Works
+
+11.1 Anyone who distributes a Derivative Work must make its complete
+     source code publicly available, free of charge, under this License.
+
+11.2 This License must not be modified, replaced or supplemented with
+     additional restrictions in any Derivative Work.
+
+12. Third-Party Components
+
+Third-party libraries, fonts, Quran text and audio sources, Hadith sources
+and icons remain subject to their own licenses, listed in
+THIRD_PARTY_LICENSES.md. You must comply with those licenses as well.
+
+13. Contributions
+
+13.1 Any contribution submitted to the Mihrab project is accepted under
+     this License.
+
+13.2 The contributor keeps the copyright in their contribution, and grants
+     Mihrab Team, the copyright holder of Mihrab, a perpetual, worldwide, irrevocable and royalty-free
+     right to use, modify and distribute the contribution, and to license
+     it under these or any other terms.
+
+13.3 By submitting a contribution, the contributor confirms that they have
+     the right to grant these permissions.
+
+14. Disclaimer and Limitation of Liability
+
+14.1 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+     EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+     MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+14.2 IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+     CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+     TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+     SOFTWARE OR ITS USE.
+
+14.3 Prayer times, the Qibla direction, the Hijri calendar and zakat
+     results are calculated estimates. They are not a fatwa or a religious
+     ruling.
+
+15. Language
+
+This License is published in English with an Arabic translation. If the
+two differ, the English text prevails.
+
+16. Severability
+
+If any provision of this License is held to be invalid or unenforceable in
+any jurisdiction, the remaining provisions shall remain in full force and
+effect.

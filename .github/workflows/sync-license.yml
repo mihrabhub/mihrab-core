@@ -1,0 +1,45 @@
+name: Sync License from mihrab-phone
+
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-license
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout mihrab-core
+        uses: actions/checkout@v4
+
+      - name: Fetch LICENSE and LICENSE_AR.md from mihrab-phone
+        run: |
+          set -euo pipefail
+          tmp_en="$(mktemp)"
+          tmp_ar="$(mktemp)"
+          curl -fsSL "https://raw.githubusercontent.com/mihrabhub/mihrab-phone/main/LICENSE" -o "$tmp_en"
+          curl -fsSL "https://raw.githubusercontent.com/mihrabhub/mihrab-phone/main/LICENSE_AR.md" -o "$tmp_ar"
+          test -s "$tmp_en"
+          test -s "$tmp_ar"
+          mv "$tmp_en" LICENSE
+          mv "$tmp_ar" LICENSE_AR.md
+
+      - name: Commit and push if updated
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain LICENSE LICENSE_AR.md)" ]; then
+            echo "License files are already up to date."
+            exit 0
+          fi
+          git config user.name "MihrabHub"
+          git config user.email "367772379+mihrabhub@users.noreply.github.com"
+          git add LICENSE LICENSE_AR.md
+          git commit -m "Sync LICENSE and LICENSE_AR.md from mihrab-phone"
+          git push
